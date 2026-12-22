@@ -1,0 +1,6 @@
+{
+  "name": "Ақылды пульс бақылау жүйесі (ESP32)",
+  "description": "ESP32 микроконтроллеріне негізделген пульс бақылау жүйесінің қазақ тіліндегі адаптивті веб-сайты және интерактивті симуляторы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
